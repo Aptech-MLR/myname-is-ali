@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+ 
+}
+/* p{
+    background-color: bisque;
+    color: brown;
+    font-size: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+} */
+.heading{
+    font-size: 35px;
+    font-style: italic;
+    color: darkorange;
+}
+#para{
+    background-color: brown;
+}
